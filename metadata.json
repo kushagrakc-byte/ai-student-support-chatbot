@@ -1,0 +1,6 @@
+{
+  "name": "AI Chatbot for Student Support Services",
+  "description": "RAG-powered AI student support assistant answering queries on scholarships, exams, library, hostel, certificates, and academic services grounded in official college documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
